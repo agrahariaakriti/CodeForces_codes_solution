@@ -1,3 +1,5 @@
+import sys
+input = sys.stdin.readline
 def solve():
     s=input()
     prefix_sum=[0]*len(s)
