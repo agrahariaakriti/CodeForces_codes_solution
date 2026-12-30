@@ -6,15 +6,16 @@
 
 | Total Problems | Topics |
 |---|---|
-| 5 | 6 |
+| 6 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (2)
+- [dp](#dp) (1)
 - [greedy](#greedy) (2)
-- [implementation](#implementation) (1)
+- [implementation](#implementation) (2)
 - [math](#math) (1)
 - [sortings](#sortings) (1)
 - [strings](#strings) (2)
@@ -28,6 +29,12 @@
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/231/A%20-%20Team/solution.py) |
 
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.py) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
@@ -39,6 +46,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.py) |
 | 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/520/A%20-%20Pangram/solution.py) |
 
 ### math
