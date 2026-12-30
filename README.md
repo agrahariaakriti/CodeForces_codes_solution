@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 3 | 4 |
+| 4 | 5 |
 
 ---
 
@@ -14,8 +14,9 @@
 
 - [brute force](#brute-force) (2)
 - [greedy](#greedy) (1)
+- [implementation](#implementation) (1)
 - [math](#math) (1)
-- [strings](#strings) (1)
+- [strings](#strings) (2)
 
 ---
 
@@ -32,6 +33,12 @@
 |---|---------|------------|----------|
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/231/A%20-%20Team/solution.py) |
 
+### implementation
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/520/A%20-%20Pangram/solution.py) |
+
 ### math
 
 | # | Problem | Difficulty | Solution |
@@ -43,6 +50,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.py) |
+| 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/520/A%20-%20Pangram/solution.py) |
 
 ---
 
