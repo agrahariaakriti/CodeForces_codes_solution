@@ -6,18 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 7 |
+| 7 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (2)
-- [dp](#dp) (1)
+- [dp](#dp) (2)
 - [greedy](#greedy) (2)
-- [implementation](#implementation) (2)
+- [implementation](#implementation) (3)
 - [math](#math) (1)
-- [sortings](#sortings) (1)
+- [sortings](#sortings) (2)
 - [strings](#strings) (2)
 
 ---
@@ -34,6 +34,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.py) |
+| 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.py) |
 
 ### greedy
 
@@ -47,6 +48,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.py) |
+| 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.py) |
 | 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/520/A%20-%20Pangram/solution.py) |
 
 ### math
@@ -60,6 +62,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 160A | [Twins](https://codeforces.com/contest/160/problem/A) | 900 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/160/A%20-%20Twins/solution.py) |
+| 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.py) |
 
 ### strings
 
