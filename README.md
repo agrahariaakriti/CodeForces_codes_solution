@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 7 | 7 |
+| 8 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (2)
-- [dp](#dp) (2)
+- [brute force](#brute-force) (3)
+- [dp](#dp) (3)
 - [greedy](#greedy) (2)
 - [implementation](#implementation) (3)
 - [math](#math) (1)
@@ -28,12 +28,14 @@
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/363/B%20-%20Fence/solution.py) |
 
 ### dp
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.py) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/363/B%20-%20Fence/solution.py) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.py) |
 
 ### greedy
