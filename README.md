@@ -6,19 +6,19 @@
 
 | Total Problems | Topics |
 |---|---|
-| 10 | 9 |
+| 11 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [binary search](#binary-search) (1)
+- [binary search](#binary-search) (2)
 - [brute force](#brute-force) (4)
 - [dp](#dp) (3)
-- [greedy](#greedy) (3)
+- [greedy](#greedy) (4)
 - [implementation](#implementation) (4)
-- [math](#math) (1)
-- [sortings](#sortings) (2)
+- [math](#math) (2)
+- [sortings](#sortings) (3)
 - [strings](#strings) (2)
 - [two pointers](#two-pointers) (1)
 
@@ -29,6 +29,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/279/B%20-%20Books/solution.py) |
+| 1201C | [Maximum Median](https://codeforces.com/contest/1201/problem/C) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/1201/C%20-%20Maximum%20Median/solution.py) |
 
 ### brute force
 
@@ -54,6 +55,7 @@
 | 26B | [Regular Bracket Sequence](https://codeforces.com/contest/26/problem/B) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/26/B%20-%20Regular%20Bracket%20Sequence/solution.py) |
 | 160A | [Twins](https://codeforces.com/contest/160/problem/A) | 900 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/160/A%20-%20Twins/solution.py) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 1201C | [Maximum Median](https://codeforces.com/contest/1201/problem/C) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/1201/C%20-%20Maximum%20Median/solution.py) |
 
 ### implementation
 
@@ -69,6 +71,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 1201C | [Maximum Median](https://codeforces.com/contest/1201/problem/C) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/1201/C%20-%20Maximum%20Median/solution.py) |
 
 ### sortings
 
@@ -76,6 +79,7 @@
 |---|---------|------------|----------|
 | 160A | [Twins](https://codeforces.com/contest/160/problem/A) | 900 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/160/A%20-%20Twins/solution.py) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.py) |
+| 1201C | [Maximum Median](https://codeforces.com/contest/1201/problem/C) | 1400 | [Python 3](https://github.com/agrahariaakriti/CodeForces_codes_solution/blob/HEAD/1201/C%20-%20Maximum%20Median/solution.py) |
 
 ### strings
 
